@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Sazicor</title>
+    <meta name="description" content="Talk to Sazicor about a new build, a project rescue, or moving your existing application onto our hosting in Sydney or Singapore." />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 32 32" fill="none">
+              <defs>
+                <linearGradient id="bm" x1="0" y1="0" x2="32" y2="32">
+                  <stop offset="0%" stop-color="#5B5BF6" />
+                  <stop offset="100%" stop-color="#22D3EE" />
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#bm)" />
+              <path d="M10 20.5c1.5 1.4 3.7 2.1 5.8 2.1 3 0 4.8-1.3 4.8-3.4 0-1.8-1.3-2.7-4.2-3.3l-1.6-.3c-1.5-.3-2.2-.7-2.2-1.6 0-1 .9-1.6 2.4-1.6 1.6 0 2.8.6 3.7 1.6l2.2-2.1c-1.3-1.5-3.3-2.4-5.8-2.4-3.1 0-5 1.4-5 3.7 0 2 1.4 3 4.1 3.5l1.6.3c1.5.3 2.2.7 2.2 1.6 0 1-.9 1.5-2.6 1.5-1.8 0-3.3-.7-4.4-1.8l-2 2.2z" fill="#fff" />
+            </svg>
+          </span>
+          <span class="brand-name">Sazicor</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#approach">Approach</a></li>
+            <li><a href="index.html#stack">Stack</a></li>
+            <li><a href="index.html#work">Work</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="header-cta">
+          <a href="mailto:hello@sazicor.com" class="btn btn-primary btn-sm">
+            hello@sazicor.com
+          </a>
+          <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="grid-overlay"></div>
+        </div>
+        <div class="container page-hero reveal">
+          <span class="eyebrow"><span class="dot"></span> Contact</span>
+          <h1>Tell us what’s <span class="grad-text">slow, fragile,</span> or stuck.</h1>
+          <p class="lead">
+            Whether it’s a new application, a website that needs a serious
+            rebuild, or hosting that has outgrown its current home — we’d
+            love to hear about it. Most enquiries get a thoughtful reply
+            within one business day.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <div class="container contact-grid">
+          <form class="contact-form reveal" data-contact-form novalidate>
+            <div class="row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="company">Company</label>
+                <input id="company" name="company" type="text" autocomplete="organization" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required autocomplete="email" />
+              </div>
+              <div class="field">
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field">
+                <label for="service">What can we help with?</label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service…</option>
+                  <option>Application development</option>
+                  <option>Web development</option>
+                  <option>Cloud or local hosting</option>
+                  <option>Care &amp; ongoing support</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="budget">Indicative budget</label>
+                <select id="budget" name="budget">
+                  <option value="">Prefer not to say</option>
+                  <option>Under AUD $15k</option>
+                  <option>AUD $15k – $50k</option>
+                  <option>AUD $50k – $150k</option>
+                  <option>AUD $150k+</option>
+                  <option>Ongoing retainer</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">Tell us about your project</label>
+              <textarea id="message" name="message" required placeholder="What are you trying to build, fix or replace? Be as specific as you like — we read every word."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Send enquiry
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+            <p class="fine">We’ll never share your details. By submitting you agree to our basic privacy practices.</p>
+          </form>
+
+          <aside class="contact-side">
+            <div class="info-card reveal">
+              <h3>Email us directly</h3>
+              <p>Often the fastest way to get a real engineer on the line.</p>
+              <p><a href="mailto:hello@sazicor.com">hello@sazicor.com</a></p>
+            </div>
+
+            <div class="info-card reveal">
+              <h3>Where we work</h3>
+              <div class="row-two">
+                <div>
+                  <strong>Sydney</strong>
+                  <span>AEST / AEDT</span>
+                </div>
+                <div>
+                  <strong>Singapore</strong>
+                  <span>SGT</span>
+                </div>
+              </div>
+              <p style="margin-top:12px">Remote-friendly across APAC. On-site visits available within Australia for discovery workshops.</p>
+            </div>
+
+            <div class="info-card reveal">
+              <h3>What happens next</h3>
+              <ol style="padding-left:18px; margin:0; color:var(--ink-500); display:grid; gap:6px; font-size:0.95rem;">
+                <li>We read your enquiry and reply within one business day.</li>
+                <li>A 30-minute call to understand the shape of the problem.</li>
+                <li>A written proposal, milestones and price within five days.</li>
+              </ol>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">
+              <svg viewBox="0 0 32 32" fill="none">
+                <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#bm)" />
+                <path d="M10 20.5c1.5 1.4 3.7 2.1 5.8 2.1 3 0 4.8-1.3 4.8-3.4 0-1.8-1.3-2.7-4.2-3.3l-1.6-.3c-1.5-.3-2.2-.7-2.2-1.6 0-1 .9-1.6 2.4-1.6 1.6 0 2.8.6 3.7 1.6l2.2-2.1c-1.3-1.5-3.3-2.4-5.8-2.4-3.1 0-5 1.4-5 3.7 0 2 1.4 3 4.1 3.5l1.6.3c1.5.3 2.2.7 2.2 1.6 0 1-.9 1.5-2.6 1.5-1.8 0-3.3-.7-4.4-1.8l-2 2.2z" fill="#fff" />
+              </svg>
+            </span>
+            <span class="brand-name">Sazicor</span>
+          </a>
+          <p>A software studio building and hosting modern web and business applications across Australia and South-East Asia.</p>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#hosting">Cloud &amp; local hosting</a></li>
+            <li><a href="services.html#applications">Application development</a></li>
+            <li><a href="services.html#web">Web development</a></li>
+            <li><a href="services.html#care">Care &amp; support plans</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html#approach">Our approach</a></li>
+            <li><a href="index.html#work">Selected work</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Get in touch</h4>
+          <ul class="contact-list">
+            <li><a href="mailto:hello@sazicor.com">hello@sazicor.com</a></li>
+            <li>Sydney · Singapore</li>
+            <li>Mon – Fri · 09:00 – 18:00 AEST</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year>2026</span> Sazicor Pty Ltd. All rights reserved.</span>
+        <span class="footer-tagline">Built and hosted by the team who answer the phone.</span>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
